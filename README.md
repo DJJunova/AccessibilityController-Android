@@ -20,7 +20,9 @@ autorisations (caméra, affichage par-dessus les apps, service d'accessibilité)
 - Contrôle facial (25 gestes), contrôle oculaire (calibration 16 points, ou mesure directe des yeux
   en 32 points, expérimentale), auto-clic (dwell)
 - Souris à balayage : tout le téléphone avec un seul bouton, geste, mot ou bruit
-- Clavier à l'écran avec prédiction de mots et accents
+- Clavier virtuel dans les 13 langues : touches classiques ou grandes touches, accents en un appui, mots
+  proposés, flèches et copier-coller, plus de 1 900 emojis, thèmes, lecture à voix haute et balayage à un
+  seul bouton
 - Commandes vocales et actions par bruit. Dictée dans les champs de texte, avec ponctuation parlée et commandes d’édition dans les 13 langues de l’application
 - Interrupteurs externes : contacteur adapté, touche de clavier, bouton de manette ou touche de volume
 - Commandes virtuelles : boutons et joysticks posés par-dessus les autres applications
@@ -45,6 +47,11 @@ L'Appel à l'aide envoie par SMS, uniquement quand vous le déclenchez et aux se
 avez choisis, les informations que vous avez saisies (nom, message, adresse, infos médicales) et la
 position si vous l'autorisez.
 
+Le clavier virtuel retient des mots que vous écrivez avec lui, et ceux qui se suivent, pour mieux les
+proposer. Il ne retient rien dans un champ de mot de passe, ni dans un champ qui demande de ne rien
+apprendre (onglet privé, par exemple). « Apprendre mes mots » se désactive et « Oublier mes mots » efface
+tout, dans Clavier virtuel › Prédiction. Le développeur ne les reçoit jamais.
+
 Les remplacements de texte comparent ce que vous écrivez à vos raccourcis sur l'appareil, sans le garder
 ni l'envoyer ; les champs de mot de passe ne sont jamais lus.
 
@@ -57,6 +64,10 @@ Le chat « Assistance » de la page Aide envoie au développeur, par Discord et 
 écrivez : votre prénom, votre message, l'e-mail et les fichiers que vous ajoutez, le modèle du
 téléphone et les versions d'Android et de l'application. Rien d'autre ne lui est envoyé : pas de
 compte, pas de publicité, pas de pisteur.
+
+La sauvegarde que vous enregistrez depuis l'application contient vos réglages, dont les mots appris par le
+clavier et les informations de l'Appel à l'aide. Si la sauvegarde d'Android est activée sur votre
+téléphone, Android garde aussi ces réglages dans votre compte Google ; la Domotique n'y est jamais copiée.
 
 L'application vérifie ses mises à jour auprès de GitHub.
 
